@@ -1,0 +1,180 @@
+code:X:Y:Z:NumeroGeneration:CodePere:CodeMere:nom:prenom:sexe:date de naissance:deces:profession:NbConjoints:liste conjoints:NbEnfants:Fichier Image
+;156;0;800;0;3;0;0;SCIBERRAS-XIBERRAS;Maria Marie;F;Naissance : 1872;Décès : 3.3.1961;;1;158;8;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SCIBERRAS Maria Marie.jpg
+;158;300;800;0;3;270;1353;MAGRI;François Francesco Francis Louis Luigi;M;Naissance : 1870;Décès : 20.9.1927;Cocher;1;156;8;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\MAGRI François Francesco Francis Louis Luigi.jpg
+;118;150;600;0;4;158;156;MAGRI;Salvina, Joseph, Antonia;F;Naissance : 11.3.1901;Décès : 22.6.1994;;1;121;9;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\MAGRI Salvina.jpg
+;121;700;600;0;4;130;266;SAMMUT;Joseph Guiseppe Giuseppe;M;Naissance : 10.9.1886;Décès : 26.5.1942;Peintre en bâtiment;1;118;9;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Guiseppe3.jpg
+;63;425;400;0;5;121;118;SAMMUT;Hélène;F;Naissance : 23.11.1926;Décès : 3.12.2020;Sténo-dactylo, retraitée;1;62;4;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Hélène.jpg
+;62;1000;400;0;5;0;0;ESPINOSA;Mariano;M;Naissance : 10.11.1929;Décès : 31.1.2024;Comptable, retraité;1;63;4;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Mariano2.JPG
+;16;712;200;0;6;62;63;ESPINOSA;Luc-Michel Gérard;M;Naissance : 16.9.1957;Décès : 15.11.2017;Informaticien;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Luc-Michel.jpg
+;42;712;200;200;6;62;63;ESPINOSA;Paul Bernard Fortuné;M;Naissance : 10.5.1955;;Masseur kinésithérapeute;1;34;3;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Paul-2.jpg
+;34;1687;200;200;6;0;0;BONNEFOY;Dominique Anne Josèphe;F;Naissance : 6.5.1953;;Infirmière;1;42;3;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\BONNEFOY Dominique.jpg
+;10;1199;0;200;7;42;34;ESPINOSA;Madeline Anne Marie;F;Naissance : 29.4.1979;;Fabricante en Imprimerie;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Madeline_1367.jpg
+;22;1199;0;600;7;42;34;ESPINOSA;Jacques François;M;Naissance : 25.3.1982;;Serveur, cuisinier;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Jacques_IMG_6269.JPG
+;26;1199;0;1000;7;42;34;ESPINOSA;Laurine;F;Naissance : 28.5.1983;;Responsable R & D BISCOTTE PASQUIER;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Laurine.jpg
+;85;712;200;1400;6;62;63;ESPINOSA;Bernadette Jocelyne;F;Naissance : 16.11.1958;;Cadre, informaticienne;1;83;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Bernadette_IMG_6423.jpg
+;83;1687;200;1400;6;0;0;ROUBINE;Elie David;M;Naissance : 29.8.1957;;Cadre, Informaticien;1;85;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ROUBINE Elie.JPG
+;187;1199;0;1400;7;83;85;ROUBINE;Hélène-Bernadette;F;Naissance : 26.1.1992;;Lycéenne;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ROUBINE Helene.jpg
+;245;1199;0;1800;7;83;85;ROUBINE;Guillaume David;M;Naissance : 23.1.1987;;Lycéen;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ROUBINE Guillaume.jpg
+;97;712;200;2000;6;62;63;ESPINOSA;Margaret Renée;F;Naissance : 17.7.1953;;Institutrice;1;108;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Margaret2003.jpg
+;108;1687;200;2000;6;381;652;CALLEJA;Francis Franco-Carlos;M;Naissance : 21.4.1954;;Gestionnaire;1;97;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\CALLEJA Francis_203.jpg
+;113;1199;0;2000;7;108;97;CALLEJA;Marie-Hélène Carmen;F;Naissance : 10.4.1982;;Assistante de Direction;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\CALLEJA Marie-Hélène_IMG_1986.jpg
+;114;1199;0;2400;7;108;97;CALLEJA;Julien;M;Naissance : 15.2.1984;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\CALLEJA Julien_IMG_6414.JPG
+;381;1200;400;2000;5;0;0;CALLEJA;Julian;M;Naissance : 3.6.1921;Décès : 30.1.1981;Patron d'une blanchisserie;1;652;4;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\6-familles\famille_CALLEJA Julian_272 - 08-079.jpg
+;652;2175;400;2000;5;304;534;SCIBERRAS-XIBERRAS;Carmen Carmela;F;Naissance : 9.12.1919;Décès : 26.9.1985;;1;381;4;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SCIBERRAS Carmen.jpg
+;375;1687;200;2800;6;381;652;CALLEJA;Doris Maria-Dolores;F;;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\CALLEJA Doris_P6210080.JPG
+;474;1687;200;3000;6;381;652;CALLEJA;Helen;F;;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\CALLEJA Helen_269 - 08-079.jpg
+;478;1687;200;3200;6;381;652;CALLEJA;Charli Carmelo;M;;;Patissier;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\CALLEJA Charli_268 - 08-079.jpg
+;304;1950;600;2000;4;162;163;SCIBERRAS-XIBERRAS;Carmelo Carmeno;M;Naissance : 22.10.1877;Décès : 1919;;1;534;4;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SCIBERRAS Carmelo.JPG
+;534;2400;600;2000;4;0;0;SACCO;Hélène Elena;F;Naissance : 5.6.1893;Décès : 1.11.1971;;1;304;4;
+;653;2175;400;3400;5;304;534;SCIBERRAS-XIBERRAS;Joseph Guiseppe;M;Naissance : 16.2.1918;Décès : 23.8.2003;;1;1528;2;
+;1528;1200;400;3400;5;0;0;FENECH;Angela;F;Naissance : 17.10.1922;Décès : 11.6.1999;;1;653;2;
+;1322;1687;200;3400;6;653;1528;SCIBERRAS-XIBERRAS;Charlie Charles;M;;;;0;;0;
+;1326;1687;200;3600;6;653;1528;SCIBERRAS-XIBERRAS;Ignatus Ignace;M;;;;0;;0;
+;654;2175;400;3800;5;304;534;SCIBERRAS-XIBERRAS;Salvatore;M;Naissance : 11.5.1914;Décès : 15.10.2003;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SCIBERRAS Salvatore.JPG
+;655;2175;400;4000;5;304;534;SCIBERRAS-XIBERRAS;Grace, Gracia;F;Naissance : 10.1.1917;Décès : 25.2.2000;;0;;0;
+;162;1700;800;2000;3;358;6268;SCIBERRAS-XIBERRAS;Salvatore, Salvador, Salvatoris(Latin), Saviour;M;;;;1;163;4;
+;163;2200;800;2000;3;1131;0;BORG;Grazia, Graiche, Grace;F;;;;1;162;4;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\BORG Graiche Grace2.jpg
+;305;1950;600;4200;4;162;163;SCIBERRAS-XIBERRAS;Antoine;M;;;;0;;0;
+;1010;1950;600;4400;4;162;163;SCIBERRAS-XIBERRAS;Joseph;M;;;;2;1011 1017;5;
+;1011;2400;600;4400;4;0;0;BRIFA;Hélène;F;;;;1;1010;3;
+;306;2175;400;4400;5;1010;1011;SCIBERRAS-XIBERRAS;Salvo Salvatore;M;Naissance : 12.9.1902;Décès : 3.1999;;1;995;4;
+;995;1200;400;4400;5;0;0;SCEMBRI;Grace;F;;;;1;306;4;
+;314;1687;200;4400;6;306;995;SCIBERRAS-XIBERRAS;Helen;F;Naissance : 28.3.1942;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SCIBERRAS-XIBERRAS Helen_DSC01692.JPG
+;330;1687;200;4600;6;306;995;SCIBERRAS-XIBERRAS;Josephine;F;;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SCIBERRAS-XIBERRAS Josephine.jpg
+;331;1687;200;4800;6;306;995;SCIBERRAS-XIBERRAS;Ina;F;Naissance : 10.3.1955;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SCIBERRAS-XIBERRAS Ina.jpg
+;2933;1687;200;5000;6;306;995;SCIBERRAS-XIBERRAS;Antoine;M;;;;0;;0;
+;2928;2175;400;5200;5;1010;1011;SCIBERRAS-XIBERRAS;Gaetana;F;;;;0;;0;
+;2930;2175;400;5400;5;1010;1011;SCIBERRAS-XIBERRAS;Francis;M;;;;0;;0;
+;1017;2400;600;5600;4;0;0;INCONNUE9;Ricarda;F;;;;1;1010;2;
+;1020;2175;400;5600;5;1010;1017;SCIBERRAS-XIBERRAS;Antoine;M;;;;0;;0;
+;1021;2175;400;5800;5;1010;1017;SCIBERRAS-XIBERRAS;Carmelo;M;;;;1;1022;3;
+;1022;1200;400;5800;5;0;0;SPITERI;Cetta;F;;;;1;1021;3;
+;1025;1687;200;5800;6;1021;1022;SCIBERRAS-XIBERRAS;Ricarda;F;;;;0;;0;
+;1026;1687;200;6000;6;1021;1022;SCIBERRAS-XIBERRAS;Carmen;F;;;;0;;0;
+;1027;1687;200;6200;6;1021;1022;SCIBERRAS-XIBERRAS;Victoria;F;;;;0;;0;
+;1028;1950;600;6400;4;162;163;SCIBERRAS-XIBERRAS;Baptiste;M;;;;1;1029;4;
+;1029;2400;600;6400;4;0;0;INCONNUE10;Paola;F;;;;1;1028;4;
+;1032;2175;400;6400;5;1028;1029;SCIBERRAS-XIBERRAS;Angela;F;;;;0;;0;
+;1033;2175;400;6600;5;1028;1029;SCIBERRAS-XIBERRAS;Salvo;M;;;;0;;0;
+;1034;2175;400;6800;5;1028;1029;SCIBERRAS-XIBERRAS;Pino;M;;;;0;;0;
+;1035;2175;400;7000;5;1028;1029;SCIBERRAS-XIBERRAS;Joseph dit Pépi;M;;;;0;;0;
+;1131;2200;1000;2000;2;0;0;BORG;;M;;;;0;;1;
+;358;1500;1000;2000;2;6271;6273;SCIBERRAS-XIBERRAS;Giuseppe;M;;;;1;6268;1;
+;6268;1900;1000;2000;2;6276;6278;MICALLEF;Maria;F;;;;1;358;1;
+;6276;1800;1200;2000;1;0;0;MICALLEF;Pietro;M;;Décès : < 9.6.1838;;1;6278;1;
+;6278;2000;1200;2000;1;0;0;BORG;Grazia;F;;Décès : > 9.6.1838;;1;6276;1;
+;6271;1400;1200;2000;1;0;0;SCIBERRAS-XIBERRAS;Michel Angelo;M;;Décès : > 9.6.1838;;1;6273;1;
+;6273;1600;1200;2000;1;0;0;BORG;Elisabetta;F;;Décès : > 9.6.1838;;1;6271;1;
+;116;425;400;7200;5;121;118;SAMMUT;Georges Louis Noel;M;Naissance : 10.11.1932;Décès : 12.4.2013;;1;488;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Georges_IMG_9200.JPG
+;488;1000;400;7200;5;0;0;MARIANI;Angèle Pierrine;F;Naissance : 11.9.1934;Décès : 20.2.2008;;1;116;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\MARIANI Angèle.jpg
+;122;425;400;7400;5;121;118;SAMMUT;Jean;M;Naissance : 31.3.1931;Décès : 7.2.1996;;1;2984;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Jean.jpg
+;2984;1000;400;7400;5;0;0;CAMPOS;Josephine;F;;;;1;122;0;
+;127;425;400;7600;5;121;118;SAMMUT;Gérard;M;Naissance : 24.5.1924;Décès : 3.10.1988;;1;492;5;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Gérard .jpg
+;492;1000;400;7600;5;0;0;TUMEO;Angèle;F;Naissance : 19.2.1925;;;1;127;5;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\TUMEO Angèle.jpg
+;495;712;200;7600;6;127;492;SAMMUT;Sylvia;F;Naissance : 1.5.1955;Décès : 21.2.2026;;1;496;2;
+;496;1687;200;7600;6;0;0;de PESSEMIER;Louis;M;;;;1;495;2;
+;509;1199;0;7600;7;496;495;de PESSEMIER;Alexandra;F;Naissance : 2.4.1979;;;0;;0;
+;510;1199;0;7800;7;496;495;de PESSEMIER;Denis;M;Naissance : 17.7.1980;;;0;;0;
+;499;712;200;8000;6;127;492;SAMMUT;Elisabeth;F;Naissance : 4.1.1957;;;1;500;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Elisabeth_IMG_0104.JPG
+;500;1687;200;8000;6;0;0;LAMBERT;Gérard;M;;;;1;499;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\LAMBERT Gérard_IMG_0128.JPG
+;511;1199;0;8000;7;500;499;LAMBERT;Estelle;F;Naissance : 29.11.1982;;;0;;0;
+;512;1199;0;8200;7;500;499;LAMBERT;Stéphane;M;Naissance : 20.8.1979;;;0;;0;
+;503;712;200;8400;6;127;492;SAMMUT;Pierre;M;Naissance : 12.8.1959;;;0;;0;
+;504;712;200;8600;6;127;492;SAMMUT;Alain;M;Naissance : 18.1.1961;;;1;5442;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Alain.JPG
+;5442;1687;200;8600;6;0;0;KUCAM;Delphine;F;;;;1;504;0;
+;505;712;200;8800;6;127;492;SAMMUT;Marie-Cécile Thérèse;F;Naissance : 24.9.1962;;;1;506;1;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Marie-cécile.jpg
+;506;1687;200;8800;6;0;0;PELLETIER;Bernard;M;Naissance : 21.11.1951;Décès : 12.2.2007;;1;505;1;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\PELLETIER Bernard.JPG
+;1339;1199;0;8800;7;506;505;PELLETIER;Mélanie;F;Naissance : 9.2000;;;0;;0;
+;128;425;400;9000;5;121;118;SAMMUT;Louis Luigi;M;Naissance : 2.3.1921;Décès : 5.5.1921;;0;;0;
+;129;425;400;9200;5;121;118;SAMMUT;Fortuné Pierre;M;Naissance : 25.3.1923;Décès : 28.11.1941;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Fortuné.jpg
+;131;425;400;9400;5;121;118;SAMMUT;Marie Maria;F;Naissance : 30.7.1919;Décès : 6.11.2003;;1;136;4;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Marie.jpg
+;136;1000;400;9400;5;0;0;de SOUSA;François Francisco;M;Naissance : 19.3.1926;;Tourneur;1;131;4;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\DE SOUSA François.jpg
+;168;712;200;9400;6;136;131;de SOUSA;Geneviève Fortunée;F;Naissance : 1.5.1954;Décès : (c) 29.12.2018;Employée de bureau;1;166;3;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\de SOUSA Geneviève.JPG
+;166;1687;200;9400;6;0;0;LUVISON;Robert Victor Noël;M;Naissance : 29.9.1949;;Soudeur;1;168;3;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\LUVISON Robert.jpg
+;422;1199;0;9400;7;166;168;LUVISON;Christophe Jean-Yves;M;Naissance : 26.6.1975;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\LUVISON Christophe.JPG
+;425;1199;0;9600;7;166;168;LUVISON;Patrice Eric Laurent;M;Naissance : 28.5.1977;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\LUVISON Patrice.JPG
+;427;1199;0;10000;7;166;168;LUVISON;Laétitia Françoise Séverine;F;Naissance : 19.11.1979;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\LUVISON Laétitia_IMG_4070.JPG
+;316;712;200;10200;6;136;131;de SOUSA;Annie Laure;F;Naissance : 13.2.1952;;;1;439;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\DE SOUSA Annie_2.JPG
+;439;1687;200;10200;6;0;0;BOYER;René;M;Naissance : 25.10.1951;;;1;316;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\BOYER René-2.jpg
+;449;1199;0;10200;7;439;316;BOYER;Sébastien Jean-Paul;M;Naissance : 11.8.1977;;Surveillant pénitencière;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\BOYER Sébastien.jpg
+;451;1199;0;10600;7;439;316;BOYER;Maxime René François;M;Naissance : 21.4.1985;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\BOYER maxime.jpg
+;317;712;200;10800;6;136;131;de SOUSA;Jean-François;M;Naissance : 3.12.1949;;;1;1535;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\DE SOUSA Jean-François.JPG
+;1535;1687;200;10800;6;0;0;MENDIOLA;Marguerite Marie Vehine;F;Naissance : 26.6.1951;;;1;317;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\MENDIOLA Marguerite.JPG
+;453;1199;0;10800;7;317;1535;de SOUSA;Gabriel, Gaby Teikipauo;M;Naissance : 20.11.1978;;Technico-commercial traitement des eaux;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\de SOUSA Gabriel.jpg
+;455;1199;0;11200;7;317;1535;de SOUSA;Raphaël, Ralph Kohuotiu;M;Naissance : 7.5.1986;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\de SOUSA Ralph_IMG_2147-2.jpg
+;318;712;200;11400;6;136;131;de SOUSA;Thérèse Adèle;F;Naissance : 22.4.1948;;Secrétaire;1;431;1;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\de SOUSA Thérèse_IMG_9097.JPG
+;431;1687;200;11400;6;0;0;COIRO;Louis;M;Naissance : 24.3.1944;;Technicien métreur;1;318;1;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\COIRO Louis_IMG_9097.JPG
+;646;1199;0;11400;7;431;318;COIRO;Germinal;M;Naissance : 5.3.1978;;Lieutenant de sapeurs pompiers professionnel;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\COIRO Germinal_P1090551.jpg
+;134;425;400;11800;5;121;118;SAMMUT;Charles Carmelo;M;Naissance : 31.12.1917;Décès : 12.11.1995;Chef d'atelier;1;139;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Charles.jpg
+;139;1000;400;11800;5;0;0;SHERIA;Joséphine;F;;;;1;134;0;
+;491;425;400;12000;5;121;118;SAMMUT;Hélène;F;Naissance : (c) 7.10.1925;Décès : 7.8.1926;;0;;0;
+;130;600;800;0;3;0;0;SAMMUT;Carmelo Charles Carmmele;M;Naissance : 5.3.1856;Décès : < 1962;;1;266;3;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Carmelo.jpg
+;266;800;800;0;3;0;0;SPITTERI SPETERI;Helena Helen Hélène;F;Naissance : 9.7.1858;Décès : < 1962;;1;130;3;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SPITTERI Helen.jpg
+;1060;700;600;12200;4;130;266;SAMMUT;Rocco;M;Naissance : 25.12.1891;Décès : 4.8.1962;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Rocco.jpg
+;2710;700;600;12400;4;130;266;SAMMUT;Vincent;M;Naissance : 9.12.1895;Décès : 26.11.1963;Fabricant de tuiles - Lement tile maker;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Vincent.jpg
+;307;150;600;12600;4;158;156;MAGRI;Rocco;M;;Décès : 8.9.1963;;2;1036 2764;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\MAGRI Rocco.jpg
+;1036;700;600;12600;4;0;0;INCONNUE8;Victorine;F;;;;1;307;0;
+;2764;700;600;12800;4;0;0;INCONNUE6;Jeanne;F;;;;1;307;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\INCONNUE6 Jeanne.jpg
+;308;150;600;13000;4;158;156;MAGRI;Jean;M;;Décès : 21.9.1973;;1;2633;1;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\MAGRI Jean.jpg
+;2633;700;600;13000;4;0;0;CASSAR;Ida;F;;Décès : 6.8.1977;;1;308;1;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\CASSAR Ida.jpg
+;2729;425;400;13000;5;308;2633;MAGRI;Louis;M;;;;1;2732;0;
+;2732;1000;400;13000;5;0;0;INCONNUE5;Yolande;F;;;;1;2729;0;
+;309;150;600;13200;4;158;156;MAGRI;Marianne Maria Anna;F;;Décès : 28.11.1923;;1;1257;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\MAGRI Marianne Maria Anna.jpg
+;1257;700;600;13200;4;0;0;BUTTIGIEG;Joseph;M;;Décès : 1921;;1;309;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\BUTTIGIEG Joseph Tony.jpg
+;1261;425;400;13200;5;1257;309;BUTTIGIEG;François;M;;;;0;;0;
+;1263;425;400;13400;5;1257;309;BUTTIGIEG;Philomène;F;;;;1;1265;5;
+;1265;1000;400;13400;5;0;0;SALIBA;Antoine;M;;;;1;1263;5;
+;1269;712;200;13400;6;1265;1263;SALIBA;Joseph;M;;;;1;2717;0;
+;2717;1687;200;13400;6;0;0;INCONNUE3;Nicole;F;;;;1;1269;0;
+;1271;712;200;13600;6;1265;1263;SALIBA;Victorine;F;;;;0;;0;
+;1273;712;200;13800;6;1265;1263;SALIBA;Marie;F;;;;1;2744;1;
+;2744;1687;200;13800;6;0;0;ZORILLA;Antoine;M;;;;1;1273;1;
+;2748;1199;0;13800;7;2744;1273;ZORILLA;Valérie;F;;;;0;;0;
+;1275;712;200;14200;6;1265;1263;SALIBA;Antoine;M;;;;0;;0;
+;1277;712;200;14400;6;1265;1263;SALIBA;Cathy;F;;;;0;;0;
+;310;150;600;14600;4;158;156;MAGRI;Lucrèce;F;;;;0;;0;
+;311;150;600;14800;4;158;156;MAGRI;Joséphine;F;Naissance : 7.9.1906;Décès : 12.6.1977;;1;1577;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\MAGRI Joséphine.jpg
+;1577;700;600;14800;4;0;0;AGOSTINI;Auguste;M;;Décès : < 12.6.1977;;1;311;0;
+;312;150;600;15000;4;158;156;MAGRI;Carméla Carmen;F;Naissance : 25.3.1905;Décès : 2.9.2002;;1;319;5;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\MAGRI Carméla Carmen.jpg
+;319;700;600;15000;4;0;0;DEGUARA;Joseph Guiseppe John;M;Naissance : 8.8.1900;Décès : 28.11.1963;Agent à l'énergie électrique du Maroc EEM;1;312;5;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\DEGUARA Guiseppe Joseph John.jpg
+;322;425;400;15000;5;319;312;DEGUARA;Carmélo Charles;M;Naissance : 27.1.1923;Décès : 4.2.1969;Mécanicien, agent EEM-EDF;1;521;4;
+;521;1000;400;15000;5;0;0;SALIBA;Victorine Saveria Séverine Maria Marie;F;Naissance : 21.6.1927;Décès : 7.9.1988;Cantinière - vendeuse;1;322;4;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SALIBA Victorine.JPG
+;338;712;200;15000;6;322;521;DEGUARA;René Joseph;M;Naissance : 3.10.1947;;EDF, retraité;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\DEGUARA René_paul (3).JPG
+;339;712;200;15200;6;322;521;DEGUARA;Christiane Carmen;F;Naissance : 20.6.1949;;EDF;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\DEGUARA Christiane_IMG_8263-2.JPG
+;340;712;200;15400;6;322;521;DEGUARA;Jacqueline Paulette;F;Naissance : 12.6.1952;;Assistance en gestion du personnel;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\DEGUARA Jacqueline.jpg
+;341;712;200;15600;6;322;521;DEGUARA;Bernadette Claudine;F;Naissance : 9.11.1955;;Animateur RAE de la ville de Paris;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\DEGUARA Bernadette.jpg
+;323;425;400;15800;5;319;312;DEGUARA;Louis;M;Naissance : 22.7.1927;;;1;1245;1;
+;1245;1000;400;15800;5;0;0;LEMAIRE;Yvette;F;;;;1;323;1;
+;1249;712;200;15800;6;323;1245;DEGUARA;Louis;M;;;;0;;0;
+;324;425;400;16000;5;319;312;DEGUARA;Jean;M;Naissance : 25.5.1930;;;1;1231;4;
+;1231;1000;400;16000;5;0;0;SAGON;Geneviève;F;;;;1;324;4;
+;1235;712;200;16000;6;324;1231;DEGUARA;Jean-Pierre;M;;;;0;;0;
+;1237;712;200;16200;6;324;1231;DEGUARA;Roger;M;;;;0;;0;
+;1239;712;200;16400;6;324;1231;DEGUARA;Geneviève;F;;;;0;;0;
+;1241;712;200;16600;6;324;1231;DEGUARA;Véronique;F;;;;0;;0;
+;325;425;400;16800;5;319;312;DEGUARA;André;M;Naissance : 12.2.1933;;Agent EDF- GDF;1;1281;2;
+;1281;1000;400;16800;5;0;0;THOMANN;Christiane Georgette;F;Naissance : 10.7.1933;;;1;325;2;
+;1285;712;200;16800;6;325;1281;DEGUARA;Andrée Christiane;F;Naissance : 25.1.1958;Décès : 28.10.1972;;0;;0;
+;1287;712;200;17000;6;325;1281;DEGUARA;Christine Dominique;F;Naissance : 11.7.1965;;;0;;0;
+;326;425;400;17200;5;319;312;DEGUARA;Marie-Louise;F;Naissance : 18.10.1935;;Agent EEM;1;328;0;
+;328;1000;400;17200;5;0;0;GEBLEUX;Jacques;M;Naissance : 15.9.1932;;;1;326;0;
+;313;150;600;17400;4;158;156;MAGRI;Antoine;M;Naissance : 6.1.1915;Décès : 29.10.1960;;1;1044;5;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\MAGRI Antoine.jpg
+;1044;700;600;17400;4;0;0;DEBONO;Rosalie;F;Naissance : 21.3.1921;;;1;313;5;
+;352;425;400;17400;5;313;1044;MAGRI;Louis;M;Naissance : 19.8.1938;;;0;;3;
+;3929;712;200;17400;6;352;0;MAGRI;Erik;M;Naissance : 9.5.1966;;;0;;0;
+;3931;712;200;17600;6;352;0;MAGRI;Tony;M;Naissance : 5.8.1964;;;0;;0;
+;3933;712;200;17800;6;352;0;MAGRI;Peter;M;Naissance : 28.10.1969;;;0;;0;
+;353;425;400;18000;5;313;1044;MAGRI;Marianne;F;Naissance : 21.10.1943;;;1;1047;0;
+;1047;1000;400;18000;5;0;0;SERRALBO;Antoine dit Toni;M;Naissance : 28.10.1944;;;1;353;0;
+;354;425;400;18200;5;313;1044;MAGRI;Michel;M;Naissance : 27.12.1941;;;0;;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\MAGRI Michel 02101985.jpg
+;3911;712;200;18200;6;354;0;MAGRI;Bernard;M;Naissance : 13.6.1969;;;0;;0;
+;3913;712;200;18400;6;354;0;MAGRI;André;M;Naissance : 19.11.1967;;;0;;0;
+;355;425;400;18600;5;313;1044;MAGRI;Lucrèce;F;Naissance : 22.5.1945;;;1;1050;2;
+;1050;1000;400;18600;5;0;0;ALGARRA;Elio;M;Naissance : 1.12.1948;;;1;355;2;
+;1053;712;200;18600;6;1050;355;ALGARRA;Michel;M;Naissance : 1973;;;0;;0;
+;1054;712;200;18800;6;1050;355;ALGARRA;Natalie;F;;;;0;;0;
+;356;425;400;19000;5;313;1044;MAGRI;Evelyne;F;Naissance : 7.2.1960;;;1;1055;0;
+;1055;1000;400;19000;5;0;0;LADEVESA;Antoine dit Toni;M;;;;1;356;0;
+;270;200;1000;0;2;0;0;MAGRI;Giovanni, Jean, John, Joannis(Latin);M;;;;2;1353 1585;1;
+;1353;400;1000;0;2;0;0;AQUILINA;Carmela;F;;;;1;270;1;
+;1585;400;1000;19200;2;0;0;BORGES;Carmen;F;;;;1;270;0;

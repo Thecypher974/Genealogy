@@ -1,0 +1,171 @@
+code:X:Y:Z:NumeroGeneration:CodePere:CodeMere:nom:prenom:sexe:date de naissance:deces:profession:NbConjoints:liste conjoints:NbEnfants:Fichier Image
+;255;250;800;0;3;262;263;ORTIZ VASQUEZ;Juana Jeanne;F;Naissance : 24.4.1893;Décès : 7.4.1976;;1;96;8;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ORTIZ VASQUEZ Jeanne.jpg
+;96;900;800;0;3;112;259;ESPINOSA RIQUELME;Mariano Angel Marcelino;M;Naissance : 18.6.1877;Décès : 24.2.1942;Cocher de Fiacres;3;255 3066 4412;12;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Mariano Angel Marcelino.jpg
+;46;575;600;0;4;96;255;ESPINOSA;Pierre Bernard;M;Naissance : 11.2.1933;;Comptable mécanographe;1;1181;3;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Pierre.JPG
+;1181;1500;600;0;4;4694;4697;VALENZA;Marie Claire Lucie;F;Naissance : 1.7.1945;Décès : 16.6.1971;Monteuse TV;1;46;3;
+;637;1037;400;0;5;46;1181;ESPINOSA;Valérie;F;Naissance : 29.4.1968;;Secrétaire médicale;1;639;3;
+;639;1800;400;0;5;0;0;LAVALEUR;Yannick;M;Naissance : 1967;;;1;637;3;
+;642;1418;200;0;6;639;637;LAVALEUR;Elsa;F;Naissance : (c) 1993;;;0;;0;
+;643;1418;200;200;6;639;637;LAVALEUR;Ophélie;F;Naissance : (c) 1995;;;0;;0;
+;644;1418;200;400;6;639;637;LAVALEUR;Franck;M;Naissance : (c) 1999;;;0;;0;
+;638;1037;400;600;5;46;1181;ESPINOSA;Hervé Louis;M;Naissance : 5.10.1970;;Mécanicien diesel;1;2699;3;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Hervé.jpg
+;2699;1800;400;600;5;0;0;HENDERYCK;Sophie;F;;;;1;638;3;
+;645;1418;200;600;6;638;2699;ESPINOSA;Philipine;F;Naissance : 1996;;;0;;0;
+;2704;1418;200;800;6;638;2699;ESPINOSA;Valentin;M;Naissance : 1999;;;0;;0;
+;5140;1418;200;1000;6;638;2699;ESPINOSA;Léo;M;;;;0;;0;
+;4702;1037;400;1200;5;46;1181;ESPINOSA;Valérie Pierre;F;Naissance : 5.7.1965;Décès : 6.7.1965;;0;;0;
+;4694;1400;800;0;3;0;0;VALENZA;Sauveur;M;;Décès : > 16.6.1971;;1;4697;1;
+;4697;1600;800;0;3;0;0;SALEMI;Jacqueline;F;;Décès : < 6.6.1964;;1;4694;1;
+;62;575;600;1400;4;96;255;ESPINOSA;Mariano;M;Naissance : 10.11.1929;Décès : 31.1.2024;Comptable, retraité;1;63;4;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Mariano2.JPG
+;63;1500;600;1400;4;121;118;SAMMUT;Hélène;F;Naissance : 23.11.1926;Décès : 3.12.2020;Sténo-dactylo, retraitée;1;62;4;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Hélène.jpg
+;16;1037;400;1400;5;62;63;ESPINOSA;Luc-Michel Gérard;M;Naissance : 16.9.1957;Décès : 15.11.2017;Informaticien;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Luc-Michel.jpg
+;42;1037;400;1600;5;62;63;ESPINOSA;Paul Bernard Fortuné;M;Naissance : 10.5.1955;;Masseur kinésithérapeute;1;34;3;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Paul-2.jpg
+;34;1800;400;1600;5;0;0;BONNEFOY;Dominique Anne Josèphe;F;Naissance : 6.5.1953;;Infirmière;1;42;3;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\BONNEFOY Dominique.jpg
+;10;1418;200;1600;6;42;34;ESPINOSA;Madeline Anne Marie;F;Naissance : 29.4.1979;;Fabricante en Imprimerie;2;1520 5517;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Madeline_1367.jpg
+;1520;2000;200;1600;6;0;0;VIRICELLE;Aymeric Pierre-Marie André;M;Naissance : 10.2.1976;;Militaire S-Off dans l'Armée de l'Air;1;10;1;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\VIRICELLE Aymeric.jpg
+;5390;1709;0;1600;7;1520;10;VIRICELLE;Alan Paul André;M;Naissance : 29.3.2008;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\VIRICELLE Alan_1110.jpg
+;5517;2000;200;1800;6;0;0;DUMESNIL;Edwige Lucien;M;Naissance : 9.2.1973;;Menuisier;1;10;1;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\DUMESNIL Edwige.jpg
+;5519;1709;0;1800;7;5517;10;DUMESNIL;Emy Kenalyn Éleana;F;Naissance : 12.6.2016;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\DUMESNIL Emy.jpg
+;22;1418;200;2000;6;42;34;ESPINOSA;Jacques François;M;Naissance : 25.3.1982;;Serveur, cuisinier;1;5669;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Jacques_IMG_6269.JPG
+;5669;2000;200;2000;6;0;0;HOAREAU;Mélanie;F;;;;1;22;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\HOAREAU Mélanie_IMG_6421.JPG
+;5671;1709;0;2000;7;22;5669;ESPINOSA;Eva;F;Naissance : 26.7.2016;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Eva_4340.jpg
+;5673;1709;0;2200;7;22;5669;ESPINOSA;Naomi;F;Naissance : 30.10.2021;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Naomi_IMG_6380.JPG
+;26;1418;200;2400;6;42;34;ESPINOSA;Laurine;F;Naissance : 28.5.1983;;Responsable R & D BISCOTTE PASQUIER;1;5428;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Laurine.jpg
+;5428;2000;200;2400;6;0;0;SARRAZIN;Mathieu;M;Naissance : 24.8.1980;;;1;26;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SARRAZIN Mathieu_162.jpg
+;5464;1709;0;2400;7;5428;26;SARRAZIN;Cléa Antonia;F;Naissance : 30.9.2010;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SARRAZIN Cléa_IMG_8191.JPG
+;5512;1709;0;2600;7;5428;26;SARRAZIN;Ruben;M;Naissance : 18.5.2013;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SARRAZIN Ruben_IMG_3224.JPG
+;85;1037;400;2800;5;62;63;ESPINOSA;Bernadette Jocelyne;F;Naissance : 16.11.1958;;Cadre, informaticienne;1;83;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Bernadette_IMG_6423.jpg
+;83;1800;400;2800;5;0;0;ROUBINE;Elie David;M;Naissance : 29.8.1957;;Cadre, Informaticien;2;85 7667;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ROUBINE Elie.JPG
+;187;1418;200;2800;6;83;85;ROUBINE;Hélène-Bernadette;F;Naissance : 26.1.1992;;Lycéenne;1;6647;1;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ROUBINE Helene.jpg
+;6647;2000;200;2800;6;0;0;INCONNU23;Khodor;M;;;;1;187;1;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\6-familles\famille_ROUBINE Khodor  Hélène_IMG_6397.JPG
+;7333;1709;0;2800;7;6647;187;INCONNU23;Jana;F;Naissance : > 8.2026;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\INCONNU23 Jana_2026.jpg
+;245;1418;200;3000;6;83;85;ROUBINE;Guillaume David;M;Naissance : 23.1.1987;;Lycéen;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ROUBINE Guillaume.jpg
+;7667;1037;400;3200;5;0;0;INCONNUE20;;F;;;;1;83;0;
+;97;1037;400;3400;5;62;63;ESPINOSA;Margaret Renée;F;Naissance : 17.7.1953;;Institutrice;1;108;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Margaret2003.jpg
+;108;1800;400;3400;5;0;0;CALLEJA;Francis Franco-Carlos;M;Naissance : 21.4.1954;;Gestionnaire;1;97;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\CALLEJA Francis_203.jpg
+;113;1418;200;3400;6;108;97;CALLEJA;Marie-Hélène Carmen;F;Naissance : 10.4.1982;;Assistante de Direction;1;5257;1;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\CALLEJA Marie-Hélène_IMG_1986.jpg
+;5257;2000;200;3400;6;0;0;LAUNAY;Benoit;M;;;;1;113;1;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\LAUNAY Benoit_IMGP0808.JPG
+;5479;1709;0;3400;7;5257;113;LAUNAY;Lorenzo;M;Naissance : 25.8.2011;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\LAUNAY Lorenzo_202.jpg
+;114;1418;200;3600;6;108;97;CALLEJA;Julien;M;Naissance : 15.2.1984;;;1;5649;3;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\CALLEJA Julien_IMG_6414.JPG
+;5649;2000;200;3600;6;0;0;PERESSON;Mélanie;F;;;;1;114;3;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\PERESSON Mélanie_IMG_6252.JPG
+;5651;1709;0;3600;7;114;5649;CALLEJA;Louis;M;Naissance : 1.10.2019;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\CALLEJA Louis.jpg
+;5653;1709;0;3800;7;114;5649;CALLEJA;Jade;F;Naissance : 1.10.2019;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\CALLEJA Jade.jpg
+;5675;1709;0;4000;7;114;5649;CALLEJA;Léon;M;Naissance : 27.6.2022;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\CALLEJA Léon_IMG_6282.JPG
+;121;1400;800;1400;3;0;0;SAMMUT;Joseph Guiseppe Giuseppe;M;Naissance : 10.9.1886;Décès : 26.5.1942;Peintre en bâtiment;1;118;9;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Guiseppe3.jpg
+;118;1600;800;1400;3;0;0;MAGRI;Salvina, Joseph, Antonia;F;Naissance : 11.3.1901;Décès : 22.6.1994;;1;121;9;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\MAGRI Salvina.jpg
+;116;1500;600;4200;4;121;118;SAMMUT;Georges Louis Noel;M;Naissance : 10.11.1932;Décès : 12.4.2013;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Georges_IMG_9200.JPG
+;122;1500;600;4400;4;121;118;SAMMUT;Jean;M;Naissance : 31.3.1931;Décès : 7.2.1996;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Jean.jpg
+;127;1500;600;4600;4;121;118;SAMMUT;Gérard;M;Naissance : 24.5.1924;Décès : 3.10.1988;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Gérard .jpg
+;128;1500;600;4800;4;121;118;SAMMUT;Louis Luigi;M;Naissance : 2.3.1921;Décès : 5.5.1921;;0;;0;
+;129;1500;600;5000;4;121;118;SAMMUT;Fortuné Pierre;M;Naissance : 25.3.1923;Décès : 28.11.1941;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Fortuné.jpg
+;131;1500;600;5200;4;121;118;SAMMUT;Marie Maria;F;Naissance : 30.7.1919;Décès : 6.11.2003;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Marie.jpg
+;134;1500;600;5400;4;121;118;SAMMUT;Charles Carmelo;M;Naissance : 31.12.1917;Décès : 12.11.1995;Chef d'atelier;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SAMMUT Charles.jpg
+;491;1500;600;5600;4;121;118;SAMMUT;Hélène;F;Naissance : (c) 7.10.1925;Décès : 7.8.1926;;0;;0;
+;615;575;600;5800;4;96;255;ESPINOSA;Dominique Domingo;M;Naissance : 24.6.1919;Décès : 11.10.2010;;1;1166;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Dominique.jpeg
+;1166;1500;600;5800;4;5940;5944;TORTOSA;Jeanne;F;Naissance : 16.10.1917;Décès : 15.11.2009;;1;615;2;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\TORTOSA Jeanne.jpeg
+;618;1037;400;5800;5;615;1166;ESPINOSA;Jeannette Jeanne;F;Naissance : 23.1.1946;Décès : 15.4.2016;;2;2722 5808;3;
+;2722;1800;400;5800;5;0;0;SOUCAS;Alain Elie;M;Naissance : 24.8.1949;;;1;618;2;
+;1490;1418;200;5800;6;2722;618;SOUCAS;Bernadette Raymonde;F;Naissance : 5.9.1971;;;0;;0;
+;3004;1418;200;6000;6;2722;618;SOUCAS;Nathalie Patricia;F;Naissance : 28.7.1973;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\SOUCAS Nathalie.jpg
+;5808;1800;400;6200;5;0;0;TORRÈS;Mathieu;M;;;;1;618;1;
+;1492;1418;200;6200;6;5808;618;TORRÈS;Laura Huguette;F;Naissance : 1987;;;0;;0;
+;621;1037;400;6400;5;615;1166;ESPINOSA;Raymond;M;Naissance : 21.7.1948;Décès : 28.11.2010;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Raymond.jpg
+;5940;1400;800;5800;3;0;0;TORTOSA;Jéronimo Agapélo Luis;M;Naissance : 23.3.1875;Décès : 7.10.1952;Charron puis carrosier;1;5944;1;
+;5944;1600;800;5800;3;0;0;SANCHEZ;Marie Rosario;F;Naissance : 1882;Décès : 1969;;1;5940;1;
+;622;575;600;6600;4;96;255;ESPINOSA;Louis Luis;M;Naissance : 10.4.1922;Décès : 2.7.2008;;1;1171;2;
+;1171;1500;600;6600;4;0;0;LOPEZ;Isabelle;F;Naissance : 26.10.1923;;;1;622;2;
+;623;1037;400;6600;5;622;1171;ESPINOSA;Roger;M;Naissance : 6.4.1950;Décès : 1997;;1;2665;4;
+;2665;1800;400;6600;5;0;0;INCONNUE1;Babette;F;;;;1;623;4;
+;2669;1418;200;6600;6;623;2665;ESPINOSA;Mathieu;M;Naissance : 4.1979;;;0;;0;
+;2671;1418;200;6800;6;623;2665;ESPINOSA;Jean-Baptiste;M;Naissance : 1983;;;0;;0;
+;2673;1418;200;7000;6;623;2665;ESPINOSA;Joan;M;Naissance : 1981;;;0;;0;
+;2675;1418;200;7200;6;623;2665;ESPINOSA;Laura;F;Naissance : 1987;;;0;;0;
+;624;1037;400;7400;5;622;1171;ESPINOSA;Christine;F;Naissance : 7.4.1955;;Médecin;2;2679 2684;1;
+;2679;1800;400;7400;5;0;0;INCONNU1;Philippe;M;;;;1;624;0;
+;2684;1800;400;7600;5;0;0;CARAYOL;Philippe;M;Naissance : 1960;;;1;624;1;
+;2688;1418;200;7600;6;2684;624;CARAYOL;Jennifer;F;Naissance : 28.12.1987;;;0;;0;
+;625;575;600;7800;4;96;255;ESPINOSA;Carmen;F;Naissance : 10.6.1924;Décès : 8.1.2017;;2;626 1507;9;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Carmen.jpg
+;626;1500;600;7800;4;0;0;RUIZ;François;M;;Décès : < 8.1.2017;;1;625;8;
+;629;1037;400;7800;5;626;625;RUIZ;Solange;F;Naissance : 1.7.1954;;;1;2643;3;
+;2643;1800;400;7800;5;0;0;LAUNAY;Jean-Marie;M;;;;1;629;3;
+;3028;1418;200;7800;6;2643;629;LAUNAY;Elodie;F;Naissance : 13.9.1980;;;0;;0;
+;3030;1418;200;8000;6;2643;629;LAUNAY;Déborah;F;Naissance : 1.1975;;;0;;0;
+;5819;1418;200;8200;6;2643;629;LAUNAY;Karl;M;;;;0;;0;
+;630;1037;400;8400;5;626;625;RUIZ;Pierre;M;Naissance : 1954;;;1;2616;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\RUIZ Pierre.JPG
+;2616;1800;400;8400;5;0;0;RUIZZ;Martine;F;;;;1;630;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\RUIZZ Martine.jpg
+;631;1037;400;8600;5;626;625;RUIZ;François;M;Naissance : 17.5.1950;;;1;2024;4;
+;2024;1800;400;8600;5;0;0;WITZ;Jocelyne;F;Naissance : 13.4.1952;;;1;631;4;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\WITZ Jocelyne.JPG
+;3022;1418;200;8600;6;631;2024;RUIZ;Kévin;M;Naissance : 27.5.1984;;;0;;0;
+;3024;1418;200;8800;6;631;2024;RUIZ;Stéphanie;F;Naissance : 25.9.1971;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\RUIZ Stéphanie_ Screenshot_20260919_111247_Fb.jpg
+;3026;1418;200;9000;6;631;2024;RUIZ;Antony;M;Naissance : 6.12.1974;;;0;;0;
+;5815;1418;200;9200;6;631;2024;RUIZ;Audivine;F;Naissance : 15.2.1987;;;0;;0;
+;632;1037;400;9400;5;626;625;RUIZ;Marie-Hélène;F;Naissance : 1951;;;2;2904 2910;4;
+;2904;1800;400;9400;5;0;0;MULLET;Christian;M;;;;1;632;4;
+;3012;1418;200;9400;6;2904;632;MULLET;Nathalie;F;Naissance : 20.1.1972;;;0;;0;
+;3014;1418;200;9600;6;2904;632;MULLET;Sébastien;M;Naissance : 25.4.1973;;;0;;0;
+;3016;1418;200;9800;6;2904;632;MULLET;Pierre;M;;;;0;;0;
+;3018;1418;200;10000;6;2904;632;MULLET;Sabrina;F;;;;0;;0;
+;2910;1800;400;10200;5;0;0;MOREAU;Thierry;M;Naissance : 1956;;;1;632;0;
+;633;1037;400;10400;5;626;625;RUIZ;Angèle;F;Naissance : 1.1.1955;;;0;;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\RUIZ Angèle.jpg
+;634;1037;400;10600;5;626;625;RUIZ;Christiane;F;Naissance : 1.1.1948;;;1;2899;4;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\RUIZ Christiane.jpg
+;2899;1800;400;10600;5;0;0;BRESSAND;Jean-Michel;M;;;;1;634;4;
+;3006;1418;200;10600;6;2899;634;BRESSAND;Sandrine;F;Naissance : 3.10.1969;;;0;;0;
+;3008;1418;200;10800;6;2899;634;BRESSAND;Valérie;F;Naissance : 1970;;;0;;0;
+;5137;1418;200;11000;6;2899;634;BRESSAND;Frédéric;M;;;;0;;0;
+;5138;1418;200;11200;6;2899;634;BRESSAND;Stéphane;M;Naissance : 2.1971;;;0;;0;
+;635;1037;400;11400;5;626;625;RUIZ;Elisabeth Juliette;F;Naissance : 15.6.1959;;;1;5822;2;
+;5822;1800;400;11400;5;0;0;RIVIERE;Joseph;M;;;;1;635;2;
+;5824;1418;200;11400;6;5822;635;RIVIERE;Ericka;F;Naissance : 29.5.1978;;;0;;0;
+;5826;1418;200;11600;6;5822;635;RIVIERE;Gatzo;M;Naissance : 12.7.1995;;;0;;0;
+;1505;1037;400;11800;5;626;625;RUIZ;Eliane;F;Naissance : 1953;;;1;2915;1;
+;2915;1800;400;11800;5;0;0;de BARGE;Emmanuel;M;;;;1;1505;1;
+;5820;1418;200;11800;6;2915;1505;de BARGE;Christophe;M;;;;0;;0;
+;1507;1500;600;12000;4;0;0;GALINDO;Jean;M;;;;1;625;1;
+;1511;1037;400;12000;5;1507;625;GALINDO;Jean-Claude;M;Naissance : 3.12.1942;Décès : 3.2.2003;;0;;0;
+;636;575;600;12200;4;96;255;ESPINOSA;Angèle Angela;F;Naissance : 7.5.1927;Décès : 7.5.1987;;1;1176;0;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\ESPINOSA Angèle.jpg
+;1176;1500;600;12200;4;0;0;CANNESTRO;Vincent;M;;;;1;636;0;
+;2963;575;600;12400;4;96;255;ESPINOSA;Manuel;M;Naissance : 1.1918;Décès : 3.1918;;0;;0;
+;2966;575;600;12600;4;96;255;ESPINOSA;Antoinette;F;Naissance : 1939;;;0;;0;
+;3066;250;800;12800;3;0;0;RAMOS;;F;;;;1;96;1;
+;675;575;600;12800;4;96;3066;ESPINOSA;Marinette;F;Naissance : 1910;Décès : 1996;;1;2990;1;
+;2990;1500;600;12800;4;0;0;PARE;;M;;;;1;675;1;
+;1515;1037;400;12800;5;2990;675;PARE;Henri;M;Naissance : 14.7.1930;;;1;2995;2;
+;2995;1800;400;12800;5;0;0;INCONNUE13;Arlette;F;;;;1;1515;2;
+;1517;1418;200;12800;6;1515;2995;PARE;Florence;F;Naissance : 1967;;;0;;0;
+;2999;1418;200;13000;6;1515;2995;PARE;Philippe;M;Naissance : 1969;;;0;;0;
+;4412;250;800;13200;3;4415;4417;CRUZ;Maria de Las Mercedes Margarita Antonia;F;Naissance : 27.6.1875;Décès : 18.8.1913;;1;96;3;
+;5798;575;600;13200;4;96;4412;ESPINOSA;Marianno Manuel Joseph;F;Naissance : 9.11.1905;Décès : 10.3.1906;;0;;0;
+;5801;575;600;13400;4;96;4412;ESPINOSA;Marie Léocadia;F;Naissance : 24.4.1909;;;0;;0;
+;5803;575;600;13600;4;96;4412;ESPINOSA;Isabelle;F;Naissance : 8.7.1913;Décès : 18.2.1918;;0;;0;
+;4415;100;1000;13200;2;0;0;CRUZ;Joseph;M;;;Maçon;1;4417;1;
+;4417;400;1000;13200;2;0;0;CUADRADO;Léocadia Léveadia;F;;Décès : 18.1.1905;;1;4415;1;
+;112;700;1000;0;2;4999;5001;ESPINOSA DIAZ;Manuel;M;;Décès : < 24.2.1942;Journalier;1;259;3;
+;259;1100;1000;0;2;5003;5005;RIQUELME;Maria;F;Naissance : ~ 1858;;;1;112;3;
+;6075;900;800;13800;3;112;259;ESPINOSA RIQUELME;Manuel Serapio;M;Baptême : 4.9.1872;;;0;;0;
+;6086;900;800;14000;3;112;259;ESPINOSA RIQUELME;Vicente;M;Naissance : 2.1886;Décès : 28.2.1886;;0;;0;
+;5003;1000;1200;0;1;0;0;RIQUELME;Mariano;M;;;;1;5005;1;
+;5005;1200;1200;0;1;0;0;URIOS;Maria;F;;;;1;5003;1;
+;4999;600;1200;0;1;0;0;ESPINOSA;Manuel;M;;;;1;5001;1;
+;5001;800;1200;0;1;0;0;DIAZ;Géronima;F;;;;1;4999;1;
+;262;100;1000;0;2;5828;5831;ORTIZ PONCE;Manuel;M;Naissance : 13.1.1871;Décès : 10.11.1929;Ebeniste;1;263;9;
+;263;400;1000;0;2;0;0;VASQUEZ-MACIA;Maria Luisa Louise "Abuela";F;Naissance : 1878;;;1;262;9;C:\Users\mado\Documents\GENEALOGIE\2-MEDIAS 2026\1-Trombi\VASQUEZ-MACIA Maria Luisa.jpg
+;2947;250;800;14200;3;262;263;ORTIZ VASQUEZ;Manuel;M;;;;0;;1;
+;2968;575;600;14200;4;2947;0;ORTIZ;;?;;;;0;;0;
+;2949;250;800;14400;3;262;263;ORTIZ VASQUEZ;Raphael;M;;;;0;;0;
+;2951;250;800;14600;3;262;263;ORTIZ VASQUEZ;Pierre;M;;Décès : > 12.1937;;1;5839;2;
+;5839;900;800;14600;3;0;0;ORTIZ LARA;Carmen;F;Naissance : 1915;;;1;2951;2;
+;2970;575;600;14600;4;2951;5839;ORTIZ ORTIZ;;?;Naissance : > 1937;;;0;;0;
+;2972;575;600;14800;4;2951;5839;ORTIZ ORTIZ;Manuel;M;Naissance : > 1936;;;0;;0;
+;2953;250;800;15000;3;262;263;ORTIZ VASQUEZ;Diego;M;;;;0;;4;
+;2974;575;600;15000;4;2953;0;ORTIZ;;?;;;;0;;0;
+;2976;575;600;15200;4;2953;0;ORTIZ;;?;;;;0;;0;
+;2978;575;600;15400;4;2953;0;ORTIZ;;?;;;;0;;0;
+;2980;575;600;15600;4;2953;0;ORTIZ;;?;;;;0;;0;
+;2955;250;800;15800;3;262;263;ORTIZ VASQUEZ;;?;;;;0;;0;
+;2957;250;800;16000;3;262;263;ORTIZ VASQUEZ;;?;;;;0;;0;
+;2959;250;800;16200;3;262;263;ORTIZ VASQUEZ;;?;;;;0;;0;
+;2961;250;800;16400;3;262;263;ORTIZ VASQUEZ;;?;;;;0;;0;
+;5828;0;1200;0;1;0;0;ORTIZ;José;M;Naissance : < 12.1890;;;1;5831;3;
+;5831;200;1200;0;1;0;0;PONCE;Carmen;F;Naissance : < 12.1890;;;1;5828;3;
+;5834;100;1000;16600;2;5828;5831;ORTIZ PONCE;Joseph;M;;;;0;;0;
+;5835;100;1000;16800;2;5828;5831;ORTIZ PONCE;José;M;Naissance : 1879;Décès : 1976;artisan graveur;0;;0;
